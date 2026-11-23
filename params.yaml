@@ -5,3 +5,9 @@ data:
 
 target: units_kwh
 group_column: feeder
+
+training:
+  validation_fraction: 0.2
+  experiment_name: G093-MP256-electricity-v1
+  registered_model_name: G093-MP256-electricity
+  ridge_alphas: [0.1, 1.0, 10.0]

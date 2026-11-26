@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: mp256-svc
+spec:
+  selector:
+    app: mp256-api
+  ports:
+    - port: 80
+      targetPort: 8000
